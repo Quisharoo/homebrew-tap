@@ -1,6 +1,9 @@
 cask "office-check-in" do
-  version "0.3.1"
-  sha256 "fe2c418759566369cffea2a0d693f130b1c2a25922ff4d8d073b80902ba46a44"
+  version "0.3.5"
+  sha256 "6e72d5b20ed2c96771672a8be5e650de3af8f7d847e3977ab49ef303bd64b655"
+
+  depends_on arch: :arm64
+  depends_on macos: ">= :sonoma"
 
   url "https://github.com/Quisharoo/office-check-In/releases/download/v#{version}/OfficeCheckIn-#{version}.zip"
   name "Office Check-In"
